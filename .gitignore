@@ -1,0 +1,23 @@
+# Node.js dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment files
+.env
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Eclipse / Java
+.metadata/
+.p2/
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
